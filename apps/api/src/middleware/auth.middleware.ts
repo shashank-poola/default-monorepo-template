@@ -1,0 +1,5 @@
+import type { Request, Response } from "express";
+
+export const authMiddleware = async ( req: Request, res: Response ) => {
+    
+}
